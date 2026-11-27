@@ -119,7 +119,7 @@ All functionality is validated by an automated unit and integration test suite i
 
 ### How to Run Tests
 ```bash
-PYTHONPATH=/home/db/Software/psysmon:/home/db/Software/SeisMIC /home/db/Software/psysmon/bin/python -m unittest psysmon_seismic.tests.test_integration
+PYTHONPATH=/home/db/Software/psysmon:/home/db/Software/SeisMIC /home/db/Software/psysmon/.venv/bin/python -m unittest psysmon_seismic.tests.test_integration
 ```
 
 ### Test Coverage Overview (23 Tests, All Passing)
